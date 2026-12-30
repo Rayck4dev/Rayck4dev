@@ -2,61 +2,76 @@
   <img src="https://i.pinimg.com/originals/f0/34/e6/f034e668f5b2bbe14c667358fb09a082.gif" width="800" />
 </p>
 
-<h1 align="center"> 👩‍💻 Welcome! I'm Raycka Castro!</h1>
+<h1 align="center">Hi there, I'm Raycka Castro! 👋</h1>
 
-<h3 align="center">💡 "Clean code is like poetry: clean, elegant and functional." </h3>
+<h3 align="center">Full-Stack Developer & QA Engineer building scalable web & mobile apps</h3>
 
-- 🚀 Full-stack developer creating scalable web and mobile applications.
-- 🌱 Currently improving my skills in **NestJS, Next.js, React, TailwindCSS and API REST**
-- ✨ Passionate about clean code, polyglot architecture, and transforming ideas into real projects.
-- 📫 Contact me: **rayckadevweb@gmail.com**  
-- 😄 Pronouns: She/Her  
-- 👩‍💻 More projects coming soon…
+<p align="center">
+  <em>"Code is like poetry: clean, elegant, and built to scale."</em>
+</p>
 
-# 🛠️ Technologies & Tools
-
-## 🎨 Frontend
-| HTML | CSS | JavaScript | TypeScript | React | Next.js | Tailwind | Vite | React Native / Expo |
-|------|-----|------------|------------|-------|---------|----------|------|---------------------|
-| <img src="https://skillicons.dev/icons?i=html" width="40"/> | <img src="https://skillicons.dev/icons?i=css" width="40"/> | <img src="https://skillicons.dev/icons?i=js" width="40"/> | <img src="https://skillicons.dev/icons?i=typescript" width="40"/> | <img src="https://skillicons.dev/icons?i=react" width="40"/> | <img src="https://skillicons.dev/icons?i=nextjs" width="40"/> | <img src="https://skillicons.dev/icons?i=tailwind" width="40"/> | <img src="https://skillicons.dev/icons?i=vite" width="40"/> | <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" width="40"/> |
+<p align="center">
+  <a href="https://www.linkedin.com/in/rayckadev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfoliorayckacastro.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:rayckadevweb@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## ⚙️ Backend & Frameworks
-| NestJS | Node.js | PHP | Python | Supabase | CodeIgniter 4 |
-|--------|---------|-----|--------|----------|---------------|
-| <img src="https://skillicons.dev/icons?i=nestjs" width="40"/> | <img src="https://skillicons.dev/icons?i=nodejs" width="40"/> | <img src="https://skillicons.dev/icons?i=php" width="40"/> | <img src="https://skillicons.dev/icons?i=python" width="40"/> | <img src="https://skillicons.dev/icons?i=supabase" width="40"/> | <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" width="40"/> |
+### About Me
+- 🚀 Full-Stack Developer focused on **TypeScript, React, Next.js, Node.js, NestJS, and PostgreSQL/Supabase**.
+- 🧪 Committed to quality with **automated testing (Jest, Cypress)**, API validation, and **GitHub CI/CD pipelines**.
+- 🤖 Building practical **AI-assisted workflows, WhatsApp Business chatbots, and LLM data pipelines** with Python.
+- 🌍 Open to **international remote opportunities** | Agile (Scrum & Kanban) | Pronouns: She/Her.
 
 ---
 
-## 🗄️ Databases & ORMs
-| PostgreSQL | MongoDB | MySQL | Prisma | Mongoose |
-|------------|---------|-------|--------|----------|
-| <img src="https://skillicons.dev/icons?i=postgres" width="40"/> | <img src="https://skillicons.dev/icons?i=mongodb" width="40"/> | <img src="https://skillicons.dev/icons?i=mysql" width="40"/> | <img src="https://skillicons.dev/icons?i=prisma" width="40"/> | <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongoose/mongoose.png" width="40" alt="Mongoose"/> |
+### 🚀 Featured Projects
+- **[Piracema SaaS (PWA)](https://piracema-one.vercel.app/)** — *Next.js, NestJS, Supabase, Jest, Cypress* · Installable PWA for fish hatchery and aquaculture management with automated CI/CD and real-time updates.
+- **[MetricsFlow AI](https://github.com/Rayck4dev/MetricsFlow_AI)** — *Next.js, NestJS, Supabase, AI* · Financial management and planning platform for micro-entrepreneurs (MEIs) with automated reports and webhooks.
+- **[JargãoZero LLM Pipeline](https://github.com/Rayck4dev/jargaozero-llm-pipeline)** — *Python, Data Pipelines* · Open-source contribution refactoring dataset splitting to prevent data leakage and maintain consistent LLM evaluation metrics.
+- **[LMS API E-Learning](https://github.com/Rayck4dev/LMS-API_E-Learning)** — *NestJS, TypeScript* · Scalable RESTful API for managing courses, students, and enrollments.
+- **[ProfAssistencIA](https://github.com/Rayck4dev/ProfAssitencIA_IA_agent)** — *Python, AI* · AI agent built to support educational workflows.
 
 ---
 
-## 🧰 DevOps, Infra & Docs
-| Docker | Swagger | Apache Hop |
-|--------|---------|------------|
-| <img src="https://skillicons.dev/icons?i=docker" width="40"/> | <img src="https://cdn.svgporn.com/logos/swagger.svg" width="40" alt="Swagger"/> | <img src="https://hop.apache.org/img/hop-logo.svg" width="40" alt="Apache Hop"/> |
+### 🛠️ Tech Stack
+
+**Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,sass,vite,html,css" alt="Frontend" />
+  <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" width="42" height="42" alt="Expo" />
+</p>
+
+**Backend, APIs & Integrations**
+<p>
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,python,php,redis" alt="Backend" />
+  <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" width="42" height="42" alt="CodeIgniter 4" />
+  <img src="https://cdn.svgporn.com/logos/swagger.svg" width="42" height="42" alt="Swagger" />
+</p>
 
 ---
 
-## 🚀 Deploy 
-| Vercel | Netlify |
-|--------|---------|
-| <img src="https://skillicons.dev/icons?i=vercel" width="40"/> | <img src="https://skillicons.dev/icons?i=netlify" width="40"/> |
+<p>Also working with: <strong>RESTful APIs, Webhooks, Meta / WhatsApp Business API, SMTP, Payment Integrations</strong></p>
 
 ---
 
-## 🛠️ Tools & Others
-| Git | WordPress | Figma |
-|-----|-----------|-------|
-| <img src="https://skillicons.dev/icons?i=git" width="40"/> | <img src="https://skillicons.dev/icons?i=wordpress" width="40"/> | <img src="https://skillicons.dev/icons?i=figma" width="40"/> |
+<br>
 
-## 📬 Connect with me
+**Databases, ORMs & Data Engineering**
+<p>
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,mongodb,prisma" alt="Databases" />
+  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongoose/mongoose.png" width="42" height="42" alt="Mongoose" />
+  <img src="https://hop.apache.org/img/hop-logo.svg" width="42" height="42" alt="Apache Hop" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raycka-messa-de-castro-408264327/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/castroo.ray)
-[![Portfólio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://portfoliorayckacastro.netlify.app)
+**Testing, QA & CI/CD**
+<p>
+  <img src="https://skillicons.dev/icons?i=jest,cypress,githubactions,docker,linux" alt="QA and DevOps" />
+</p>
+
+**Deploy & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,figma,wordpress" alt="Tools and Deploy" />
+  <img src="https://cdn.simpleicons.org/flydotio/white" width="38" height="38" alt="Fly.io" />
+</p>
