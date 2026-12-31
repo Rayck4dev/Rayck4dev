@@ -14,6 +14,7 @@
   <a href="https://www.linkedin.com/in/rayckadev"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://portfoliorayckacastro.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:rayckadevweb@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://lounge.ai/@rayck4dev"><img src="https://lounge.ai/api/badge/rayck4dev" alt="Raycka Castro on AI Lounge" height="28"></a>
 </p>
 
 ---
