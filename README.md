@@ -30,6 +30,7 @@
 ### 🚀 Featured Projects
 - **[Piracema SaaS (PWA)](https://piracema-one.vercel.app/)** — *Next.js, NestJS, Supabase, Jest, Cypress* · Installable PWA for fish hatchery and aquaculture management with automated CI/CD and real-time updates.
 - **[MetricsFlow AI](https://github.com/Rayck4dev/MetricsFlow_AI)** — *Next.js, NestJS, Supabase, AI* · Financial management and planning platform for micro-entrepreneurs (MEIs) with automated reports and webhooks.
+- **[Auxílio Gás Data Pipeline & Dashboard](https://github.com/Rayck4dev/projeto-etl-auxilio-gas)** — *Apache Hop, React, TypeScript, PostgreSQL* · ETL-backed dashboard for benefit trends, geographic distribution, and social vulnerability indicators. [Live demo](https://auxiliogasdash.vercel.app/).
 - **[JargãoZero LLM Pipeline](https://github.com/Rayck4dev/jargaozero-llm-pipeline)** — *Python, Data Pipelines* · Open-source contribution refactoring dataset splitting to prevent data leakage and maintain consistent LLM evaluation metrics.
 - **[LMS API E-Learning](https://github.com/Rayck4dev/LMS-API_E-Learning)** — *NestJS, TypeScript* · Scalable RESTful API for managing courses, students, and enrollments.
 - **[ProfAssistencIA](https://github.com/Rayck4dev/ProfAssitencIA_IA_agent)** — *Python, AI* · AI agent built to support educational workflows.
